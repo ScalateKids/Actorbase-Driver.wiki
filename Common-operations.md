@@ -27,14 +27,14 @@ As previously explained, operations on the collections can be done in a purely O
 * `listCollection`, lists all collections contained in the database, these are the collections owned by the
 profile of the applicant, including the ones he is a contributor of.
 * `addCollection` method:
-Create a new collection into Actorbase, accepting a String representing the name of the new collection; e.g.:
+&nbsp;&nbsp;Create a new collection into Actorbase, accepting a String representing the name of the new collection; e.g.:
 
-![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-AddCollection.png)
+&nbsp;&nbsp;![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-AddCollection.png)
 
-Add collection method could raise:
+&nbsp;&nbsp;Add collection method could raise:
 
-* **CollectionAlreadyExistsExc**: In case the name of the collection is already taken by another collection in Actorbase;
-* **UndefinedCollectionExc**: In case the user tried to insert a new collection with an empty name.
+&nbsp;&nbsp;* **CollectionAlreadyExistsExc**: In case the name of the collection is already taken by another collection in Actorbase;
+&nbsp;&nbsp;* **UndefinedCollectionExc**: In case the user tried to insert a new collection with an empty name.
 
 * `insert` methods:
 These methods come in two variants: the first one accepting a varargG of key-value tuple and the second one accepting an ActorbaseObject instance; e.g.:
@@ -51,5 +51,4 @@ Insert methods could raise:
 There are two variants of this method too, the usage is analogous to insert, e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Remove.png)
-
 
