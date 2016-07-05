@@ -24,9 +24,9 @@ Usernames can not be an empty string or have any blank spaces, every password mu
 
 As previously explained, operations on the collections can be done in a purely OOP fashion, this means that all methods that return an ActorbaseCollection, give the possibility to call all collection-management methods:
 
-1. `listCollection`, lists all collections contained in the database, these are the collections owned by the
+### `listCollection`, lists all collections contained in the database, these are the collections owned by the
 profile of the applicant, including the ones he is a contributor of.
-2. `addCollection` method:
+### `addCollection` method:
 Create a new collection into Actorbase, accepting a String representing the name of the new collection; e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-AddCollection.png)
@@ -36,7 +36,7 @@ Add collection method could raise:
 * **CollectionAlreadyExistsExc**: In case the name of the collection is already taken by another collection in Actorbase;
 * **UndefinedCollectionExc**: In case the user tried to insert a new collection with an empty name.
 
-3. `insert` methods:
+### `insert` methods:
 These methods come in two variants: the first one accepting a varargG of key-value tuple and the second one accepting an ActorbaseObject instance; e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Insert.png)
@@ -47,17 +47,17 @@ Insert methods could raise:
 
 * **DuplicateKeyExc**: In case of a key is already taken inside the collection.
 
-4. `remove` methods:
+### `remove` methods:
 There are two variants of this method too, the usage is analogous to insert, e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Remove.png)
 
-5. `find` method:
+### `find` method:
 This method accepts one or more Strings representing keys to be retrieved from the collection; once again the usage is similar to the insert and remove methods, e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Find.png)
 
-6. `drop` methods:
+### `drop` methods:
 Again this method has multiple variants, there is the _dropCollections_ that can be used to wipe out all the database, e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-DropCollections.png)
@@ -71,7 +71,7 @@ of collections to be removed e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Drop2.png)
 
-7. Printing collections:
+### Printing collections:
 All objects returned `ActorbaseDriver` have an override to the method `toString` that returns a pretty formatted JSON (JavaScript Object Notation) String, e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Printing.png)
@@ -80,11 +80,11 @@ it’s also possible to print all collections owned:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Printing2.png)
 
-8. `count` items inside a collection e.g.:
+### `count` items inside a collection e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Counting.png)
 
-9. `importFromFile` method that allows to import a (possibly) large number of collections directly into Actorbase
+### `importFromFile` method that allows to import a (possibly) large number of collections directly into Actorbase
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Import.png)
 
@@ -93,7 +93,7 @@ This method could raise:
 * **UndefinedFileExc**: in case the file has not been found at the given path in the filesystem;
 * **MalformedFileExc**: in case the file is not in JSON format or it is not a valid JSON.
 
-10. `exportToFile` method that allows to export one or more collections to a specified path on the filesystem
+### `exportToFile` method that allows to export one or more collections to a specified path on the filesystem
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Export.png)
 
