@@ -33,8 +33,8 @@ Create a new collection into Actorbase, accepting a String representing the name
 
 Add collection method could raise:
 
-  * **CollectionAlreadyExistsExc**: In case the name of the collection is already taken by another collection in Actorbase;
-  * **UndefinedCollectionExc**: In case the user tried to insert a new collection with an empty name.
+    * **CollectionAlreadyExistsExc**: In case the name of the collection is already taken by another collection in Actorbase;
+* **UndefinedCollectionExc**: In case the user tried to insert a new collection with an empty name.
 
 * `insert` methods:
 These methods come in two variants: the first one accepting a varargG of key-value tuple and the second one accepting an ActorbaseObject instance; e.g.:
