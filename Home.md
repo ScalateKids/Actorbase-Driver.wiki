@@ -22,7 +22,7 @@ The most common operations include:
   case class Person(name: String, age: Int)
   // class Person must be serialized
   // e.g. with scala pickling
-  val steven = Person("Steven", 64).pickle.value    // here we have an array of bytes
+  val steven = Person("Steven", 64).pickle.value  // here we have an array of bytes
   val sylvester = Person("Steven", 70).pickle.value // serialized ready to be stored
   // insert Person type object..
   coll.insert("Seagal" -> steven)
