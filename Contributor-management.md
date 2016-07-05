@@ -3,7 +3,7 @@
 Each user in Actorbase has the possibility to add and remove contributors to his collections, a user can be
 added with two levels of permissions:
 
-* _read_, means that a user can only make read operations on the collectionG without modifying it;
+* _read_, means that a user can only make read operations on the collection without modifying it;
 * _read-write_, means that a user can make read and write operations on the collection.
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Contributor.png)
