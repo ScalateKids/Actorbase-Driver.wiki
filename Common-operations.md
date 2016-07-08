@@ -89,7 +89,7 @@ it’s also possible to print all collections owned:
 
 ### Import 
 
-`importFromFile` method that allows to import a (possibly) large number of collections directly into Actorbase
+`importData` method that allows to import a (possibly) large number of collections directly into Actorbase
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Import.png)
 
@@ -100,7 +100,7 @@ This method could raise:
 
 ### Export 
 
-`exportToFile` method that allows to export one or more collections to a specified path on the filesystem
+`exportData` method that allows to export one or more collections to a specified path on the filesystem
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Export.png)
 
