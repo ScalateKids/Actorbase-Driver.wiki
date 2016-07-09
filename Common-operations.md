@@ -38,7 +38,7 @@ Add collection method could raise:
 * **UndefinedCollectionExc**: In case the user tried to insert a new collection with an empty name.
 
 ### Insert methods
-These methods come in two variants: the first one accepting a varargG of key-value tuple and the second one accepting an ActorbaseObject instance; e.g.:
+These methods come in two variants: the first one accepting a vararg of key-value tuple and the second one accepting an ActorbaseObject instance; e.g.:
 
 ![](https://github.com/ScalateKids/Actorbase-Documents/blob/master/img/RQ/DevManual/Driver-Insert.png)
 
